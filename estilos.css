@@ -1,0 +1,43 @@
+.cajabody {
+    font-family: "Times New Roman", Times, serif;
+}
+
+.tam-40px {
+    font-size: 40px;
+}
+
+.tam-small {
+    font-size: small;
+}
+
+.tam-medium {
+    font-size: medium;
+}
+
+.tam-large {
+    font-size: large;
+}
+
+.tam-xx-large {
+    font-size: xx-large;
+}
+
+.tam-xx-small {
+    font-size: xx-small;
+}
+
+.tam-2 {
+    font-size: 2%;
+}
+
+.tam-80 {
+    font-size: 80%;
+}
+
+.tam-200 {
+    font-size: 200%;
+}
+
+.tam-300 {
+    font-size: 300%;
+}
